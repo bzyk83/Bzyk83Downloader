@@ -1,30 +1,30 @@
 {
-  "version": "4.0.19",
+  "version": "4.0.20",
   "date": "2026-12-20",
   "pyc": {
     "py39": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py39.ipk",
-      "sha256": "19da442d0d59a96a251987d67851642fa9915b7abcb514978ce754834909b846"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py39.ipk",
+      "sha256": "d870519ecc0350c85cb222b800bd82d6552fa1ea87aebb4a4d2e398ec2512cfd"
     },
     "py310": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py310.ipk",
-      "sha256": "a3f19e3018b6b29caaa28e69fd22c15ef125360a35d4a10ec3eeba98233d0cac"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py310.ipk",
+      "sha256": "f6731099019bb24918c90801d866575e2049622366d72ea5b40d5bb21610e68a"
     },
     "py311": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py311.ipk",
-      "sha256": "b980c0d3fcb81baa85abd54a82504d865c6b790e02a0c1f46acae0914c9a1274"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py311.ipk",
+      "sha256": "bdc31fd23a5c209672dc5f68cf40c6db6b5071ce1dee3f967ca3e319685d2312"
     },
     "py312": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py312.ipk",
-      "sha256": "62ea6bf32498dcd109dd2d40733eeb14a9c169021f9b888ddff8a8076e07b715"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py312.ipk",
+      "sha256": "c7c65648b00fdfa029338fd85d93f97f38905dc8997753b8509a12681527f21a"
     },
     "py313": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py313.ipk",
-      "sha256": "088d27aeb5e765dd3147259e099d3e7453fcb4808dd9397ba8665913fc233c9e"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py313.ipk",
+      "sha256": "378e89559b1887bad77f30c8e49ee63fc3c669d65e498b88da06edc24a644145"
     },
     "py314": {
-      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.19_20261220_225421_all_py314.ipk",
-      "sha256": "47ec140240077dc6d7513b13a8902219855c46817565356290388f91cda30b33"
+      "file": "enigma2-plugin-extensions-bzyk83downloader_4.0.20_20261220_231013_all_py314.ipk",
+      "sha256": "fbaa7d52ecbdf726660e9d208284ccfe602f3ff104d57ed1f4714a08a4cdcc47"
     }
   }
 }
