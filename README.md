@@ -64,3 +64,11 @@ P=py314; U=https://raw.githubusercontent.com/bzyk83/Bzyk83Downloader/main; cd /t
 - **Nic się nie pobiera i nie ma żadnego komunikatu:** sprawdź internet na tunerze oraz to, czy Python jest w wersji od 3.9 do 3.14.
 - **Wtyczki nie ma w menu po instalacji:** zrestartuj cały tuner komendą `reboot`.
 
+## Screeny
+
+| **Menu główne**<br>[![Menu główne](screeny/01.jpg)](screeny/01.jpg) | **Listy kanałów**<br>[![Listy kanałów](screeny/02.jpg)](screeny/02.jpg) |
+| --- | --- |
+| **Platformy streamingowe (1/2)**<br>[![Platformy streamingowe (1/2)](screeny/03.jpg)](screeny/03.jpg) | **Platformy streamingowe (2/2)**<br>[![Platformy streamingowe (2/2)](screeny/04.jpg)](screeny/04.jpg) |
+| **EPG**<br>[![EPG](screeny/05.jpg)](screeny/05.jpg) | **Kamery internetowe**<br>[![Kamery internetowe](screeny/06.jpg)](screeny/06.jpg) |
+| **Kopie zapasowe**<br>[![Kopie zapasowe](screeny/07.jpg)](screeny/07.jpg) | **Narzędzia**<br>[![Narzędzia](screeny/08.jpg)](screeny/08.jpg) |
+| **Informacje o wtyczce**<br>[![Informacje o wtyczce](screeny/09.jpg)](screeny/09.jpg) |  |
