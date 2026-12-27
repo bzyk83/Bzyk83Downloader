@@ -1,5 +1,7 @@
-Wtyczka do aktualizacji list kanałów i nie tylko
+Wtyczka do aktualizacji list kanałów, generowania bukietów z darmowymi kanałami z platform FAST, generowania bukietów z kamerami online, dodaniem EPG do brakujących kanałów i innymi funkcjami.
 
+Grupa wsparcia 
+https://t.me/+Ed5OQDB0WTxkZmZk
 ## Pierwsza instalacja na tunerze
 
 Potrzebny jest obraz Enigma2 z Pythonem od 3.9 do 3.14 i dostęp do internetu. Zaloguj się na tuner przez SSH lub Telnet (użytkownik `root`), wklej jedną z komend poniżej i naciśnij Enter.
