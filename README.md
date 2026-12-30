@@ -2,6 +2,15 @@ Wtyczka do aktualizacji list kanałów, generowania bukietów z darmowymi kanał
 
 Grupa wsparcia 
 https://t.me/+Ed5OQDB0WTxkZmZk
+
+## Nowe funkcje
+
+- **Język wtyczki:** polski, angielski lub niemiecki.
+- **Ustawienia w jednym miejscu:** otwierasz je przyciskiem MENU na ekranie głównym albo niebieskim w Narzędziach. Zmiany zapisuje zielony przycisk, a gdy trzeba zrestartować GUI, wtyczka o to zapyta.
+- **Rozmiar czcionki:** normalna, mniejsza lub najmniejsza, gdy napisy na Twoim obrazie są za duże.
+- **Nowy ekran list kanałów:** pokazuje dokładne pozycje satelitów, wybraną listę i to, czy jest aktualna.
+- **Nowy ekran Narzędzia:** każda opcja ma ikonę i krótki opis. Pełne logi i skalowanie obrazu są teraz w Ustawieniach.
+
 ## Pierwsza instalacja na tunerze
 
 Potrzebny jest obraz Enigma2 z Pythonem od 3.9 do 3.14 i dostęp do internetu. Zaloguj się na tuner przez SSH lub Telnet (użytkownik `root`), wklej jedną z komend poniżej i naciśnij Enter.
@@ -73,4 +82,5 @@ P=py314; U=https://raw.githubusercontent.com/bzyk83/Bzyk83Downloader/main; cd /t
 | **Platformy streamingowe (1/2)**<br>[![Platformy streamingowe (1/2)](screeny/03.jpg)](screeny/03.jpg) | **Platformy streamingowe (2/2)**<br>[![Platformy streamingowe (2/2)](screeny/04.jpg)](screeny/04.jpg) |
 | **EPG**<br>[![EPG](screeny/05.jpg)](screeny/05.jpg) | **Kamery internetowe**<br>[![Kamery internetowe](screeny/06.jpg)](screeny/06.jpg) |
 | **Kopie zapasowe**<br>[![Kopie zapasowe](screeny/07.jpg)](screeny/07.jpg) | **Narzędzia**<br>[![Narzędzia](screeny/08.jpg)](screeny/08.jpg) |
+| **Ustawienia**<br>[![Ustawienia](screeny/10.jpg)](screeny/10.jpg) | **Ustawienia, najmniejsza czcionka**<br>[![Ustawienia, najmniejsza czcionka](screeny/11.jpg)](screeny/11.jpg) |
 | **Informacje o wtyczce**<br>[![Informacje o wtyczce](screeny/09.jpg)](screeny/09.jpg) |  |
